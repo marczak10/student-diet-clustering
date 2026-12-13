@@ -2,9 +2,9 @@
 
 Unsupervised clustering analysis of 582 French university students (`Student_cluster_data_OSF_VF.xlsx` and `open_data_behavioural_determinants_VF.csv`) across three domain perspectives plus a joint full-space clustering:
 
-1. **Diet quality & character (`D3`)** — macronutrient & fibre density ratios (`Protein %`, `Fat %`, `Fibre/1000 kcal`, `Plant protein share`)
-2. **Lifestyle & cooking circumstances (`L1`)** — cooking skills, kitchen equipment availability, and perception of cooking
-3. **Economic awareness & sustainability (`S1`)** — environmental knowledge, ethical & price food choice motives, organic & local buying scores
+1. **Diet quality & character (`P1`)** — macronutrient & fibre density ratios (`Protein %`, `Fat %`, `Fibre/1000 kcal`, `Plant protein share`)
+2. **Lifestyle & cooking circumstances (`P2`)** — cooking skills, kitchen equipment availability, and perception of cooking
+3. **Economic awareness & sustainability (`P3`)** — environmental knowledge, ethical & price food choice motives, organic & local buying scores
 4. **Full-space comparison (`FULL`)** — all 12 standardised features combined to test whether one global partition can replace three separate perspectives
 
 ## Repository Structure
